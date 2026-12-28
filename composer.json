@@ -1,7 +1,6 @@
 {
   "name": "mabolek/alttext",
-  "description": "",
-  "minimum-stability": "stable",
+  "description": "AltText AI - Generates alt text for images based on their content using the alttext.ai service.",
   "license": "GPL-2.0-or-later",
   "type": "typo3-cms-extension",
   "authors": [
@@ -11,16 +10,16 @@
     }
   ],
   "require": {
-
-  },
-  "autoload": {
-    "psr-4": {
-      "Mabolek\\AltText\\": "Classes/"
-    }
+    "mabolek/highlevel": "@dev",
+    "typo3/cms-core": "^14.3"
   },
   "extra": {
     "typo3/cms": {
-      "extension-key": "alttext"
+      "extension-key": "alttext",
+      "version": "0.1.0",
+      "Package": {
+        "providesPackages": {}
+      }
     }
   }
 }
