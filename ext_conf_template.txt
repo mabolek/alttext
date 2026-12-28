@@ -1,0 +1,2 @@
+# cat=Authentication; type=string; label=API Key: The API key from alttext.ai
+apiKey =
