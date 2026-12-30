@@ -20,5 +20,6 @@ integrations:
       - sys_file_metadata.alternative
       - sys_file_reference.alternative
     label: 'Generate Text Alternative'
+    fileExtensions: [jpg, jpeg, png, gif, webp, bmp]
     icon: 'EXT:alttext/Resources/Public/Icons/AltText.svg'
     value: !GenerateAltText
