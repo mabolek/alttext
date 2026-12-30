@@ -14,8 +14,8 @@ values:
       responsePath: alt_text
       errorPath: error
 
-fieldButtons:
-  generateAltText:
+integrations:
+  generateAltText: !FieldButton
     field:
       - sys_file_metadata.alternative
       - sys_file_reference.alternative
