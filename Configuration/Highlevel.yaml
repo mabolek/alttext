@@ -23,3 +23,10 @@ integrations:
     fileExtensions: [jpg, jpeg, png, gif, webp, bmp]
     icon: 'EXT:alttext/Resources/Public/Icons/AltText.svg'
     value: !GenerateAltText
+
+  generateAltTextInMedia: !MediaButton
+    label: 'Generate Text Alternative'
+    icon: 'EXT:alttext/Resources/Public/Icons/AltText.svg'
+    field: alternative
+    fileExtensions: [jpg, jpeg, png, gif, webp, bmp]
+    value: !GenerateAltText
