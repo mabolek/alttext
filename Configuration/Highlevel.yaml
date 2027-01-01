@@ -8,7 +8,7 @@ values:
       url: 'https://alttext.ai/api/v1/images'
       headers:
         X-API-Key: !Setting { extension: alttext, name: apiKey }
-      json:
+      data:
         image:
           raw: !Previous
         overwrite: true
