@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:alttext/Resources/Private/Language/locallang.xlf" date="2027-01-01T12:00:00Z" product-name="alttext">
+        <body>
+            <trans-unit id="generateAltText">
+                <source>Generate Text Alternative</source>
+            </trans-unit>
+            <trans-unit id="setting.apiKey">
+                <source>API Key: The API key from alttext.ai</source>
+            </trans-unit>
+            <trans-unit id="setting.keepExistingText">
+                <source>Keep Existing Text: Do nothing if there already is a text alternative. Editors have to empty the field first to get a new one.</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

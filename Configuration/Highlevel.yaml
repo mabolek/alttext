@@ -25,13 +25,13 @@ integrations:
     field:
       - sys_file_metadata.alternative
       - sys_file_reference.alternative
-    label: 'Generate Text Alternative'
+    label: 'LLL:EXT:alttext/Resources/Private/Language/locallang.xlf:generateAltText'
     fileExtensions: [jpg, jpeg, png, gif, webp, bmp]
     icon: 'EXT:alttext/Resources/Public/Icons/AltText.svg'
     value: !GenerateAltText
 
   generateAltTextInMedia: !MediaButton
-    label: 'Generate Text Alternative'
+    label: 'LLL:EXT:alttext/Resources/Private/Language/locallang.xlf:generateAltText'
     icon: 'EXT:alttext/Resources/Public/Icons/AltText.svg'
     field: alternative
     fileExtensions: [jpg, jpeg, png, gif, webp, bmp]

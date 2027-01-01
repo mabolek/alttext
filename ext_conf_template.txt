@@ -1,5 +1,5 @@
-# cat=Authentication; type=string; label=API Key: The API key from alttext.ai
+# cat=Authentication; type=string; label=LLL:EXT:alttext/Resources/Private/Language/locallang.xlf:setting.apiKey
 apiKey =
 
-# cat=Behavior; type=boolean; label=Keep Existing Text: Do nothing if there already is a text alternative. Editors have to empty the field first to get a new one.
+# cat=Behavior; type=boolean; label=LLL:EXT:alttext/Resources/Private/Language/locallang.xlf:setting.keepExistingText
 keepExistingText = 0
