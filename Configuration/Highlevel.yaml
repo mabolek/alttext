@@ -1,5 +1,10 @@
 values:
   GenerateAltText: !Steps
+    - !If
+      condition: !All
+        - !Setting { extension: alttext, name: keepExistingText }
+        - !Not { value: !IsEmpty { value: !FieldValue } }
+      then: !StopQuietly
     - !FileContent
     - !ResizeImage { maxWidth: 1500, maxHeight: 1500 }
     - !Base64Encode
