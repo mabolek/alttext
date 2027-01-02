@@ -3,23 +3,70 @@
   "description": "AltText AI - Generates alt text for images based on their content using the alttext.ai service.",
   "license": "GPL-2.0-or-later",
   "type": "typo3-cms-extension",
+  "keywords": [
+    "typo3",
+    "TYPO3 CMS",
+    "alt text",
+    "accessibility"
+  ],
   "authors": [
     {
       "name": "Mathias Bolt Lesniak",
       "email": "git@mabolek.dev"
     }
   ],
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/mabolek/highlevel"
+    }
+  ],
   "require": {
-    "mabolek/highlevel": "@dev",
-    "typo3/cms-core": "^14.3"
+    "php": "^8.2",
+    "mabolek/highlevel": "^0.1",
+    "typo3/cms-core": "^14.3.11",
+    "typo3/cms-filelist": "^14.3.11"
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.65",
+    "phpunit/phpunit": "^11.5",
+    "typo3/coding-standards": "^0.8.0",
+    "typo3/testing-framework": "^9.5.0"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "autoload-dev": {
+    "psr-4": {
+      "Mabolek\\AltText\\Tests\\": "Tests/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "typo3/class-alias-loader": true,
+      "typo3/cms-composer-installers": true
+    },
+    "sort-packages": true,
+    "vendor-dir": ".Build/vendor"
   },
   "extra": {
     "typo3/cms": {
       "extension-key": "alttext",
-      "version": "0.1.0",
       "Package": {
         "providesPackages": {}
-      }
+      },
+      "app-dir": ".Build",
+      "web-dir": ".Build/public"
+    },
+    "branch-alias": {
+      "dev-main": "0.1.x-dev"
     }
+  },
+  "scripts": {
+    "ci:php:cs-fixer": "php-cs-fixer fix --config .php-cs-fixer.php -v --dry-run --using-cache no --diff",
+    "ci:static": [
+      "@ci:php:cs-fixer"
+    ],
+    "ci:tests": "phpunit -c Build/phpunit/FunctionalTests.xml",
+    "fix:php": "php-cs-fixer fix --config .php-cs-fixer.php"
   }
 }
